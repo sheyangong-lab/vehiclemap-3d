@@ -50,5 +50,6 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           gh release create "$TAG" "$RUNNER_TEMP/VehicleMap-1.0.0-3d.jar" \
+            --repo "$GITHUB_REPOSITORY" \
             --title "VehicleMap 3D $TAG" \
             --notes-file "$RUNNER_TEMP/RELEASE_NOTES.md"
