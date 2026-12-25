@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="vehiclemap"
+version="1.0.0"
+displayName="VehicleMap"
+authors="VehicleMapTeam"
+description='''
+Vehicle detection and BlueMap integration mod.
+Detects physics vehicles from Sable and displays them on BlueMap web map.
+'''
+
+[[dependencies.vehiclemap]]
+modId="neoforge"
+type="required"
+versionRange="[4,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.vehiclemap]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"

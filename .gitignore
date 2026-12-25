@@ -1,0 +1,16 @@
+# Build outputs
+build/
+deps/
+classpath.txt
+sources.txt
+__pycache__/
+*.pyc
+
+# Local machine configuration
+local.env
+
+# OS / editor files
+.DS_Store
+*.swp
+.idea/
+.vscode/
