@@ -5,11 +5,10 @@ license="MIT"
 [[mods]]
 modId="vehiclemap"
 version="1.0.0"
-displayName="VehicleMap"
-authors="VehicleMapTeam"
+displayName="VehicleMap 3D"
+authors="syg"
 description='''
-Vehicle detection and BlueMap integration mod.
-Detects physics vehicles from Sable and displays them on BlueMap web map.
+Projects Sable physics structures onto BlueMap as real block models, with material filtering, compass HUD, smooth motion prediction, player tracking and independent contraption attachments.
 '''
 
 [[dependencies.vehiclemap]]
